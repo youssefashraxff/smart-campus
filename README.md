@@ -118,7 +118,7 @@ questions from live data. It needs a free Groq API key:
 1. Create one at https://console.groq.com/keys.
 2. Copy `services/chatbot-service/src/main/resources/application-local.yml.example` to `application-local.yml`
    and paste the key (or `export GROQ_API_KEY=gsk_...` before starting the service).
-3. Run `ChatbotServiceApplication` (port 5005) next to the other services.
+3. Start it with the other services: in VS Code, **Run and Debug → All services** (it is part of that group), or run `ChatbotServiceApplication` (port 5005) on its own.
 
 Without a key the service still starts; `/api/chat` answers 503 "isn't configured yet". Details: `docs/spec.md` §9.
 
