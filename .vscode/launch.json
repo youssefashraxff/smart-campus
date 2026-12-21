@@ -31,6 +31,13 @@
     },
     {
       "type": "java",
+      "name": "Chatbot Service (5005)",
+      "request": "launch",
+      "mainClass": "com.smartcampus.chatbot.ChatbotServiceApplication",
+      "projectName": "chatbot-service"
+    },
+    {
+      "type": "java",
       "name": "Gateway (5010)",
       "request": "launch",
       "mainClass": "com.smartcampus.gateway.GatewayApplication",
@@ -45,6 +52,7 @@
         "Facility Catalog (5002)",
         "Booking Engine (5003)",
         "Notification Service (5004)",
+        "Chatbot Service (5005)",
         "Gateway (5010)"
       ],
       "stopAll": true
